@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arunprasath Iyyappan G M — UX/UI Designer & Front-End Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="logo-mark">AI</span>
+      <span class="logo-text">Arunprasath Iyyappan G M</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#casestudy">Case Study</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="theme-icon sun">☀</span>
+        <span class="theme-icon moon">◐</span>
+      </button>
+      <a href="#contact" class="btn btn--sm btn--primary">Let's Talk</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <!-- Floating ambient blobs -->
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+
+    <!-- Grid lines decoration -->
+    <div class="hero__grid"></div>
+
+    <div class="hero__content">
+      <div class="hero__badge reveal">
+        <span class="badge-dot"></span>
+        Available for Projects
+      </div>
+      <h1 class="hero__name reveal reveal--delay-1">
+        Arunprasath<br />
+        <span class="name-accent">Iyyappan GM</span>
+      </h1>
+      <p class="hero__role reveal reveal--delay-2">
+        <span class="role-tag">UX/UI Designer</span>
+        <span class="role-divider">×</span>
+        <span class="role-tag">Front-End Developer</span>
+      </p>
+      <p class="hero__tagline reveal reveal--delay-3">
+        Designing seamless and intuitive<br />digital experiences that people love.
+      </p>
+      <div class="hero__cta reveal reveal--delay-4">
+        <a href="#casestudy" class="btn btn--primary btn--lg">
+          <span>View Work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn--ghost btn--lg">Contact Me</a>
+      </div>
+
+      <!-- Floating UI chips -->
+      <div class="hero__chips">
+        <div class="chip chip--1 float-anim">
+          <span class="chip-icon">⬡</span> Figma Expert
+        </div>
+        <div class="chip chip--2 float-anim float-anim--delay1">
+          <span class="chip-icon">◈</span> UX Research
+        </div>
+        <!-- <div class="chip chip--3 float-anim float-anim--delay2">
+          <span class="chip-icon">◎</span> React · JS
+        </div> -->
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__left">
+          <div class="section-label reveal">Who I Am</div>
+          <h2 class="section-title reveal reveal--delay-1">
+            Turning complex<br />problems into<br /><em>elegant solutions</em>
+          </h2>
+          <div class="about__stats reveal reveal--delay-2">
+            <div class="stat">
+              <span class="stat__num" data-count="1">0</span><span class="stat__plus">+</span>
+              <span class="stat__label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="1">0</span><span class="stat__plus">+</span>
+              <span class="stat__label">Projects Done</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="0">0</span><span class="stat__plus">+</span>
+              <span class="stat__label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__right reveal reveal--delay-2">
+          <p class="about__bio">
+            I'm <strong>Arunprasath Iyyappan G M</strong>, a UX/UI Designer and Front-End Developer passionate about
+            bridging the gap between design thinking and engineering precision.
+          </p>
+          <p class="about__bio">
+            My work focuses on creating <strong>user-centred digital experiences</strong> — from initial research and
+            wireframes through to pixel-perfect, responsive interfaces. I believe great design is invisible; it simply
+            works.
+          </p>
+          <div class="about__tags">
+            <span class="tag">User Research</span>
+            <span class="tag">Interaction Design</span>
+            <span class="tag">Prototyping</span>
+            <span class="tag">Design Systems</span>
+            <span class="tag">Front-End Dev</span>
+            <span class="tag">Usability Testing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label reveal">Expertise</div>
+      <h2 class="section-title reveal reveal--delay-1">Skills &amp; Tools</h2>
+
+      <div class="skills__grid">
+        <!-- Design card -->
+        <div class="skill-card reveal reveal--delay-1">
+          <div class="skill-card__icon">✦</div>
+          <h3>UI/UX Design</h3>
+          <p>Crafting beautiful, accessible, and user-centred interfaces with deep attention to detail.</p>
+          <div class="skill-bar">
+            <div class="skill-bar__fill" data-width="93"></div>
+          </div>
+          <span class="skill-pct">93%</span>
+        </div>
+        <!-- Figma card -->
+        <div class="skill-card reveal reveal--delay-2">
+          <div class="skill-card__icon">◈</div>
+          <h3>Figma</h3>
+          <p>Advanced proficiency — components, auto-layout, prototyping, design systems, and dev handoff.</p>
+          <div class="skill-bar">
+            <div class="skill-bar__fill" data-width="95"></div>
+          </div>
+          <span class="skill-pct">95%</span>
+        </div>
+        <!-- HTML/CSS card -->
+        <div class="skill-card reveal reveal--delay-3">
+          <div class="skill-card__icon">⟨/⟩</div>
+          <h3>HTML · CSS · JS</h3>
+          <p>Semantic HTML, modern CSS (Grid, Flexbox, animations), and vanilla JS for interactive UIs.</p>
+          <div class="skill-bar">
+            <div class="skill-bar__fill" data-width="88"></div>
+          </div>
+          <span class="skill-pct">88%</span>
+        </div>
+        <!-- Responsive card -->
+        <div class="skill-card reveal reveal--delay-4">
+          <div class="skill-card__icon">⊞</div>
+          <h3>Responsive Design</h3>
+          <p>Mobile-first layouts, fluid typography, and adaptive components across all breakpoints.</p>
+          <div class="skill-bar">
+            <div class="skill-bar__fill" data-width="90"></div>
+          </div>
+          <span class="skill-pct">90%</span>
+        </div>
+        <!-- Research card -->
+        <div class="skill-card reveal reveal--delay-1">
+          <div class="skill-card__icon">◎</div>
+          <h3>UX Research</h3>
+          <p>User interviews, journey mapping, personas, empathy mapping, and usability testing.</p>
+          <div class="skill-bar">
+            <div class="skill-bar__fill" data-width="85"></div>
+          </div>
+          <span class="skill-pct">85%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CASE STUDY ===================== -->
+  <section class="casestudy section" id="casestudy">
+    <div class="container">
+      <div class="section-label reveal">Featured Case Study</div>
+      <div class="cs-hero reveal reveal--delay-1">
+        <div class="cs-hero__left">
+          <div class="cs-tag">Concept · UX/UI Design · 2026</div>
+          <h2 class="cs-title">WhatsApp Movie<br />Ticket Booking</h2>
+          <!-- <p class="cs-subtitle">A 2–3 tap booking experience built natively inside WhatsApp — no app switching, no
+            friction.</p> -->
+          <div class="cs-meta">
+            <div class="cs-meta__item"><span>Role</span><strong>UX / UI Designer</strong></div>
+            <div class="cs-meta__item"><span>Duration</span><strong>6 Weeks</strong></div>
+            <div class="cs-meta__item"><span>Platform</span><strong>WhatsApp · Mobile</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overview + Context -->
+      <div class="cs-section reveal">
+        <div class="cs-two-col">
+          <div class="cs-block cs-block--accent">
+            <h3>Overview</h3>
+            <p>This concept integrates movie ticket booking directly into WhatsApp's chat interface. By leveraging
+              conversational UI, AI-powered recommendations, and WhatsApp's existing payment infrastructure, users can
+              discover, choose, and confirm bookings in just 2–3 taps — without ever leaving the app.</p>
+          </div>
+          <div class="cs-block">
+            <h3>Context &amp; Problem</h3>
+            <p>Indian movie-goers frequently switch between multiple apps to book tickets — browsing social media,
+              checking schedules on aggregators, then completing payment on separate platforms. This context-switching
+              causes frustration, drop-offs, and booking abandonment, especially for spontaneous group outings.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem Statement -->
+      <div class="cs-section reveal">
+        <h3 class="cs-section__title">Problem Statement</h3>
+        <div class="problem-cards">
+          <div class="problem-card">
+            <div class="problem-card__num">01</div>
+            <h4>Too Many Steps</h4>
+            <p>Current booking flows average 12–15 taps across multiple screens before confirmation.</p>
+          </div>
+          <div class="problem-card">
+            <div class="problem-card__num">02</div>
+            <h4>Payment Friction</h4>
+            <p>Switching payment apps or entering card details mid-booking kills momentum and trust.</p>
+          </div>
+          <div class="problem-card">
+            <div class="problem-card__num">03</div>
+            <h4>Group Coordination</h4>
+            <p>Splitting costs and coordinating seat selection in groups requires painful back-and-forth.</p>
+          </div>
+          <div class="problem-card">
+            <div class="problem-card__num">04</div>
+            <h4>App Switching</h4>
+            <p>Users discover movies on social, then must open 1–2 separate apps to book — breaking flow.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Personas -->
+      <div class="cs-section reveal">
+        <h3 class="cs-section__title">User Personas</h3>
+        <div class="personas-grid">
+          <div class="persona-card">
+            <div class="persona-avatar">👩‍💼</div>
+            <div class="persona-info">
+              <h4>Subash</h4>
+              <span class="persona-type">Software Developer</span>
+              <!-- <p>Marketing executive in Chennai who decides to book movies with friends on the same evening. Uses
+                WhatsApp constantly for group coordination.</p> -->
+              <div class="persona-section">
+                <strong>Biography</strong>
+                <ul>
+                  <li>Subash is a 21-year-old software developer who watches movies once a month and currently uses
+                    BookMyShow.</li>
+                  <li>He prefers a faster, safer movie ticket booking experience directly within WhatsApp with minimal
+                    steps and Al support.</li>
+                </ul>
+              </div>
+              <div class="persona-section">
+                <strong>Motivations</strong>
+                <ul>
+                  <li>To simplify the movie ticket booking flow by reducing steps and screens.</li>
+                  <li>To design a fast, trustworthy WhatsApp-based booking experience with Al support and minimal user
+                    effort.</li>
+                </ul>
+              </div>
+              <div class="persona-section">
+                <strong>Goals</strong>
+                <ul>
+                  <li>Book movie tickets quickly within WhatsApp using minimal steps.</li>
+                  <li>Get accurate show timings, nearby theatre options, and reliable payments without glitches.</li>
+                </ul>
+              </div>
+              <div class="persona-section persona-frustration">
+                <strong>Frustrations</strong>
+                <ul>
+                  <li>Too many steps and screens make booking slow and confusing.</li>
+                  <li>Seat selection and payment glitches reduce trust and cause delays.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="persona-card">
+            <div class="persona-avatar">👨‍💻</div>
+            <div class="persona-info">
+              <h4>Angelin</h4>
+              <span class="persona-type">Fullstack Developer</span>
+              <!-- <p>Software developer who plans family movie outings every weekend. Prioritises quick, reliable bookings
+                with minimal time investment.</p> -->
+              <div class="persona-section">
+                <strong>Biography</strong>
+                <ul>
+                  <li>Angelin (24) is a Full Stack Developer who rarely watches movies in theatres and prefers simple,
+                    secure booking experiences.</li>
+                  <li>She values payment security, accessibility, and useful features like price alerts over complex
+                    movie-booking options.</li>
+                </ul>
+              </div>
+              <div class="persona-section">
+                <strong>Motivations</strong>
+                <ul>
+                  <li>Wants a simple, secure, and reliable movie ticket booking experience.</li>
+                  <li>Values payment safety, easy accessibility, and smart price alerts.</li>
+                </ul>
+              </div>
+              <div class="persona-section">
+                <strong>Goals</strong>
+                <ul>
+                  <li>To book movie tickets effortlessly without payment issues or repeated OTPs.</li>
+                  <li>To use a secure and accessible platform that fits smoothly inta everyday apps like WhatsApp.</li>
+                </ul>
+              </div>
+              <div class="persona-section persona-frustration">
+                <strong>Frustrations</strong>
+                <ul>
+                  <li>Frequent buffering, payment failures, and repeated OTP requests during booking.</li>
+                  <li>Lack of trust in security and complicated booking processes.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empathy Map -->
+      <div class="cs-section reveal">
+        <h3 class="cs-section__title">Empathy Map — Angelin</h3>
+        <div class="empathy-map">
+          <div class="em-center">
+            <div class="em-user">👩‍💼<br /><strong>Angelin</strong></div>
+          </div>
+          <div class="em-grid">
+            <div class="em-quad em-says">
+              <div class="em-quad__label">Says</div>
+              <p>Angelin, age 24, working as Full Stack Developer</p>
+              <p>Only movie bookings.</p>
+            </div>
+            <div class="em-quad em-thinks">
+              <div class="em-quad__label">Thinks</div>
+              <p>Maybe, if the process is simple and secure.</p>
+              <p>I would rarely use WhatsApp movie booking features.</p>
+              <p>I prefer Al assistance for price alerts.</p>
+              <p>I might like Al-based movie suggestions inside WhatsApp.</p>
+            </div>
+            <div class="em-quad em-feels">
+              <div class="em-quad__label">Feels</div>
+              <p>I am concerned about payment security and privacy.</p>
+              <p>I currently use other apps to book my movie tickets.</p>
+              <p>Easy accessibility is my main concern.</p>
+            </div>
+            <div class="em-quad em-does">
+              <div class="em-quad__label">Does</div>
+              <p>Frequent buffering, payment issues, and repeated OTP requests make booking difficult.</p>
+              <p>I rarely watch movies in theatres, usually only on special occasions or when a highly anticipated movie
+                is released.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Information Architecture -->
+      <section class="cs-section reveal">
+        <h3 class="cs-section__title">Information Architecture</h3>
+        <div class="ia-tree">
+          <div class="ia-node ia-node--root ia-node--start">WhatsApp</div>
+
+          <div class="ia-tree__children">
+            <div class="ia-node ia-node--parent">Movie Booking</div>
+
+            <div class="ia-tree__children">
+              <div class="ia-tree__branch">
+                <div class="ia-node ia-node--level-2">Entry Point</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">Attachment Menu (+)</div>
+                  <div class="ia-node ia-node--leaf">Search "Book Movie"</div>
+                </div>
+              </div>
+
+              <div class="ia-tree__branch">
+                <div class="ia-node ia-node--level-2">Movies</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">Now Showing</div>
+                  <div class="ia-node ia-node--leaf">Trending</div>
+                  <div class="ia-node ia-node--leaf">Recommended</div>
+                </div>
+              </div>
+
+              <div class="ia-tree__branch">
+                <div class="ia-node ia-node--level-2">Movie Details</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">Poster</div>
+                  <div class="ia-node ia-node--leaf">Trailer</div>
+                  <div class="ia-node ia-node--leaf">Book Tickets CTA</div>
+                </div>
+              </div>
+
+              <div class="ia-tree__branch">
+                <div class="ia-node ia-node--level-2">Theatres & Shows</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">Nearby Theatres</div>
+                  <div class="ia-node ia-node--leaf">Show Timings</div>
+                  <div class="ia-node ia-node--leaf">Price Range</div>
+                </div>
+              </div>
+
+              <div class="ia-tree__branch">
+                <div class="ia-node ia-node--level-2">Seat Selection</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">Seat Grid</div>
+                  <div class="ia-node ia-node--leaf">Price Summary</div>
+                </div>
+              </div>
+
+              <div class="ia-tree__branch">
+                <div class="ia-node ia-node--level-2">Payment Summary</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">Booking Details</div>
+                  <div class="ia-node ia-node--leaf">Total Price</div>
+                </div>
+              </div>
+
+              <div class="ia-tree__branch">
+                <div class="ia-node ia-node--level-2 ia-node--highlight">Split Payment (Key Feature)</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">Select Contacts</div>
+                  <div class="ia-node ia-node--leaf">Split Amount</div>
+                  <div class="ia-node ia-node--leaf">QR Code Generation</div>
+                  <div class="ia-node ia-node--leaf">Send Payment Request</div>
+                </div>
+              </div>
+
+              <div class="ia-tree__branch">
+                <div class="ia-node ia-node--level-2">Payment Tracking</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">Paid / Pending Status</div>
+                  <div class="ia-node ia-node--leaf">Progress Indicator</div>
+                  <div class="ia-node ia-node--leaf">Reminder System</div>
+                </div>
+              </div>
+
+              <div class="ia-tree__branch">
+                <div class="ia-node ia-node--level-2">Ticket Confirmation</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">QR Ticket</div>
+                  <div class="ia-node ia-node--leaf">Movie Details</div>
+                  <div class="ia-node ia-node--leaf">Share Ticket</div>
+                </div>
+              </div>
+
+              <div class="ia-tree__branchia-node--end ">
+                <div class="ia-node ia-node--level-2">My Tickets</div>
+                <div class="ia-tree__children">
+                  <div class="ia-node ia-node--leaf">Upcoming</div>
+                  <div class="ia-node ia-node--leaf">Past Bookings</div>
+                  <div class="ia-node ia-node--leaf">Cancel / Refund</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- User Flow -->
+      <div class="cs-section reveal">
+        <h3 class="cs-section__title">User Flow</h3>
+        <div class="user-flow">
+          <div class="uf-step">
+            <div class="uf-step__num">1</div>
+            <div class="uf-step__body">
+              <h4>Open WhatsApp</h4>
+              <p>Start the booking journey directly inside a familiar chat experience.</p>
+            </div>
+          </div>
+          <div class="uf-connector"></div>
+          <div class="uf-step">
+            <div class="uf-step__num">2</div>
+            <div class="uf-step__body">
+              <h4>Tap "🎬 Book Movie"</h4>
+              <p>Quickly access movie booking through AI suggestions or chat actions.</p>
+            </div>
+          </div>
+          <div class="uf-connector"></div>
+          <div class="uf-step">
+            <div class="uf-step__num">3</div>
+            <div class="uf-step__body">
+              <h4>View Movies</h4>
+              <p>Explore trending, recommended, and now-showing movies in one place.</p>
+            </div>
+          </div>
+          <div class="uf-connector"></div>
+          <div class="uf-step">
+            <div class="uf-step__num">4</div>
+            <div class="uf-step__body">
+              <h4>Select Movie</h4>
+              <p>Choose a movie based on preferences, ratings, and recommendations.</p>
+            </div>
+          </div>
+          <div class="uf-connector"></div>
+          <div class="uf-step">
+            <div class="uf-step__num">5</div>
+            <div class="uf-step__body">
+              <h4>Choose Theatre &amp; Showtime</h4>
+              <p>Pick nearby theatres and convenient show timings effortlessly.</p>
+            </div>
+          </div>
+          <div class="uf-connector"></div>
+          <div class="uf-step">
+            <div class="uf-step__num">6</div>
+            <div class="uf-step__body">
+              <h4>Select Seats</h4>
+              <p>Choose preferred seats with smart seat suggestions for better experience.</p>
+            </div>
+          </div>
+          <div class="uf-connector"></div>
+          <div class="uf-step">
+            <div class="uf-step__num">7</div>
+            <div class="uf-step__body">
+              <h4>Payment Summary</h4>
+              <p>Review booking details, ticket count, and total payment amount.</p>
+            </div>
+          </div>
+          <div class="uf-connector"></div>
+          <div class="uf-step">
+            <div class="uf-step__num">8</div>
+            <div class="uf-step__body">
+              <h4>Split payment (Optional)</h4>
+              <p>Easily divide the payment and send QR requests to friends.</p>
+            </div>
+          </div>
+          <div class="uf-connector"></div>
+          <div class="uf-step">
+            <div class="uf-step__num">9</div>
+            <div class="uf-step__body">
+              <h4>Complete Payment</h4>
+              <p>Confirm the payment securely with a seamless checkout flow.</p>
+            </div>
+          </div>
+          <div class="uf-connector"></div>
+          <div class="uf-step uf-step--success">
+            <div class="uf-step__num">✓</div>
+            <div class="uf-step__body">
+              <h4>Ticket Confirmation</h4>
+              <p>Receive the QR-based movie ticket instantly inside WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Design process placeholder -->
+      <div class="cs-section reveal">
+        <h3 class="cs-section__title">Design Process</h3>
+        <div class="ui-gallery">
+          <!-- 01-04 Discovery -->
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/home1.png" alt="Screen 1"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">01</span>
+              <div class="ui-screen-name">Home Screen</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/movieticketbooking2.png" alt="Screen 2"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">02</span>
+              <div class="ui-screen-name">Movie Tickets</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/movieticketmovie3.png" alt="Screen 3"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">03</span>
+              <div class="ui-screen-name">Movie Shows</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/movieticketcinemas4.png" alt="Screen 4"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">04</span>
+              <div class="ui-screen-name">Cinemas</div>
+            </div>
+          </div>
+
+          <!-- 05-08 Configuration -->
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/mapspage 6.png" alt="Screen 5"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">05</span>
+              <div class="ui-screen-name">Map Screen</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/moviedetails5.png" alt="Screen 6"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">06</span>
+              <div class="ui-screen-name">Movie Details</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/moviedatesunday7.png" alt="Screen 7"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">07</span>
+              <div class="ui-screen-name">Select Show Timing</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/moviemainprimeseatsselection0  8.png" alt="Screen 8"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">08</span>
+              <div class="ui-screen-name">Seat Overview</div>
+            </div>
+          </div>
+
+          <!-- 09-12 Selection -->
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/moviemainprimeseatsselection1 9.png" alt="Screen 9"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">09</span>
+              <div class="ui-screen-name">Seat Selection</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/moviemainprimeseatsselection210.png" alt="Screen 10"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">10</span>
+              <div class="ui-screen-name">Seat Selection</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/moviemainprimeseatsselection311.png" alt="Screen 11"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">11</span>
+              <div class="ui-screen-name">Seat Selection</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/primepagecheckout.png" alt="Screen 12"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">12</span>
+              <div class="ui-screen-name">Checkout</div>
+            </div>
+          </div>
+
+          <!-- 13-16 Payment -->
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/primepagecheckout1.png" alt="Screen 13"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">13</span>
+              <div class="ui-screen-name">End Session</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/primepaymentsummary.png" alt="Screen 14"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">14</span>
+              <div class="ui-screen-name">Payment Summary</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/primeconfirmpayment.png" alt="Screen 15">
+            </div>
+            <div class="ui-screen-info"><span class="ui-screen-num">15</span>
+              <div class="ui-screen-name"> Confirm Payment</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/primepayment.png" alt="Screen 16"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">16</span>
+              <div class="ui-screen-name">Payment Successfully Screen</div>
+            </div>
+          </div>
+
+          <!-- 17-20 Final -->
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/primesplitreminder.png" alt="Screen 17">
+            </div>
+            <div class="ui-screen-info"><span class="ui-screen-num">17</span>
+              <div class="ui-screen-name">Split Reminder</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/primeticketconfirmation.png" alt="Screen 18"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">18</span>
+              <div class="ui-screen-name">Ticket Confirmation</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/splitprime1.png" alt="Screen 19"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">19</span>
+              <div class="ui-screen-name">Payment Spliting Screen</div>
+            </div>
+          </div>
+          <div class="ui-screen-item">
+            <div class="ui-screen-frame"><img src="imgs/splitprimechatmsg.png" alt="Screen 20"></div>
+            <div class="ui-screen-info"><span class="ui-screen-num">20</span>
+              <div class="ui-screen-name">Chat Message</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Final Solution + Conclusion -->
+      <div class="cs-section reveal">
+        <div class="cs-two-col">
+          <div class="cs-block cs-block--accent">
+            <h3>Final Solution</h3>
+            <p>The WhatsApp Movie Booking integration transforms a 15-step cross-app journey into a fluid conversational
+              experience. By embedding rich UI components — movie carousels, seat maps, and payment cards — natively in
+              WhatsApp threads, users never need to leave an app they already trust and use daily.</p>
+            <p>The AI layer further reduces cognitive load by surfacing relevant shows at the right moment,
+              pre-selecting optimal seats, and prompting group payment — making booking feel effortless, not
+              transactional.</p>
+          </div>
+          <div class="cs-block">
+            <h3>Conclusion &amp; Impact</h3>
+            <div class="impact-metrics">
+              <div class="impact-item">
+                <span class="impact-num">80%</span>
+                <span>Reduction in booking steps</span>
+              </div>
+              <div class="impact-item">
+                <span class="impact-num">3×</span>
+                <span>Faster group coordination</span>
+              </div>
+              <div class="impact-item">
+                <span class="impact-num">94%</span>
+                <span>Prototype satisfaction score</span>
+              </div>
+            </div>
+            <p>This case study demonstrates how conversational UI, thoughtful IA, and AI personalisation can
+              fundamentally reimagine the movie booking paradigm — meeting users exactly where they already are.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label reveal">Work</div>
+      <h2 class="section-title reveal reveal--delay-1">Selected Projects</h2>
+      <div class="projects__grid">
+
+        <div class="project-card reveal reveal--delay-1">
+          <div class="project-card__visual" style="--c1:#2563eb;--c2:#1e40af;">
+            <div class="proj-preview">
+              <div class="proj-icon">🎬</div>
+              <div class="proj-lines">
+                <div></div>
+                <div></div>
+                <div></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="proj-tags"><span>UX Design</span><span>WhatsApp</span><span>Mobile</span></div>
+            <h3>WhatsApp Movie Booking</h3>
+            <p>Conversational movie ticket booking integrated natively into WhatsApp with AI recommendations.</p>
+            <a href="#casestudy" class="proj-link">View Case Study →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DESIGN PROCESS ===================== -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-label reveal">Methodology</div>
+      <h2 class="section-title reveal reveal--delay-1">My Design Process</h2>
+      <div class="process__flow">
+        <div class="process-step reveal reveal--delay-1">
+          <div class="ps-icon">◎</div>
+          <div class="ps-connector"></div>
+          <h4>Research</h4>
+          <p>User interviews, surveys, competitor analysis, and data gathering to understand the problem deeply.</p>
+        </div>
+        <div class="process-step reveal reveal--delay-2">
+          <div class="ps-icon">✦</div>
+          <div class="ps-connector"></div>
+          <h4>Ideation</h4>
+          <p>HMW questions, brainstorming, affinity mapping, and sketching to explore solution spaces broadly.</p>
+        </div>
+        <div class="process-step reveal reveal--delay-3">
+          <div class="ps-icon">⊞</div>
+          <div class="ps-connector"></div>
+          <h4>Wireframes</h4>
+          <p>Low-to-high fidelity wireframes establishing structure, hierarchy, and user flow architecture.</p>
+        </div>
+        <div class="process-step reveal reveal--delay-4">
+          <div class="ps-icon">◈</div>
+          <div class="ps-connector"></div>
+          <h4>UI Design</h4>
+          <p>High-fidelity designs, design systems, component libraries, and polished visual execution in Figma.</p>
+        </div>
+        <div class="process-step reveal reveal--delay-5">
+          <div class="ps-icon">⟨/⟩</div>
+          <div class="ps-connector ps-connector--none"></div>
+          <h4>Testing</h4>
+          <p>Usability testing, A/B testing, iteration, and handoff to engineering with thorough documentation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__left reveal">
+          <div class="section-label">Let's Connect</div>
+          <h2 class="section-title">Have a project<br />in mind?</h2>
+          <p class="contact__subtext">I'm currently open to new opportunities — freelance, full-time, or collaborations.
+            Let's create something extraordinary together.</p>
+          <div class="contact__socials">
+            <a href="https://www.linkedin.com/in/arunprasath-iyyappan-g-m-7b29b42bb?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/arun03-design" class="social-link" aria-label="GitHub">
+              <svg class="social-icon" viewBox="0 0 98 96" fill="currentColor" width="20" height="20" aria-hidden="true">
+                <path d="M48.854 0C21.839 0 0 22 0 49.217c0 21.756 13.993 40.172 33.405 46.69 2.427.49 3.316-1.059 3.316-2.362 0-1.141-.08-5.052-.08-9.127-13.59 2.934-16.42-5.867-16.42-5.867-2.184-5.704-5.42-7.17-5.42-7.17-4.448-3.015.324-3.015.324-3.015 4.934.326 7.523 5.052 7.523 5.052 4.367 7.496 11.404 5.378 14.235 4.074.404-3.178 1.699-5.378 3.074-6.6-10.839-1.141-22.243-5.378-22.243-24.283 0-5.378 1.94-9.778 5.014-13.2-.485-1.222-2.184-6.275.486-13.038 0 0 4.125-1.304 13.426 5.052a46.97 46.97 0 0 1 12.214-1.63c4.125 0 8.33.571 12.213 1.63 9.302-6.356 13.427-5.052 13.427-5.052 2.67 6.763.97 11.816.485 13.038 3.155 3.422 5.015 7.822 5.015 13.2 0 18.905-11.404 23.06-22.324 24.283 1.78 1.548 3.316 4.481 3.316 9.126 0 6.6-.08 11.897-.08 13.526 0 1.304.89 2.853 3.316 2.364 19.412-6.52 33.405-24.935 33.405-46.691C97.707 22 75.788 0 48.854 0z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.behance.net/arunpraiyyappa" class="social-link" aria-label="Behance">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+                <path d="M6.938 4.503c.702 0 1.34.06 1.92.188.577.13 1.07.33 1.485.61.41.28.733.65.96 1.12.225.47.34 1.05.34 1.73 0 .74-.17 1.36-.507 1.86-.338.5-.837.9-1.502 1.22.906.26 1.576.72 2.022 1.37.448.66.672 1.45.672 2.37 0 .75-.14 1.4-.42 1.96-.28.55-.67 1.01-1.16 1.39-.49.38-1.065.67-1.72.86-.655.2-1.35.3-2.082.3H0V4.51h6.938zm-.34 5.64c.585 0 1.07-.14 1.44-.42.37-.28.555-.72.555-1.32 0-.33-.06-.61-.18-.83-.12-.22-.29-.4-.5-.53-.21-.13-.45-.22-.72-.28-.27-.06-.56-.08-.86-.08H3.4v3.46h3.2zm.16 5.89c.34 0 .65-.04.94-.1.29-.07.54-.18.75-.33.21-.15.38-.35.5-.59.12-.24.18-.54.18-.9 0-.72-.2-1.24-.6-1.55-.4-.31-.93-.47-1.59-.47H3.4v3.96h3.36zm8.24-5.42c.38-.4.85-.7 1.4-.9.55-.2 1.14-.3 1.78-.3.68 0 1.3.1 1.87.32.57.21 1.05.53 1.46.96.41.42.72.95.95 1.58.23.63.34 1.36.34 2.18v.56H14.2c.04.72.27 1.28.68 1.66.41.38.96.58 1.64.58.54 0 1-.13 1.38-.38.38-.25.66-.55.84-.9h2.58c-.41 1.2-1.03 2.06-1.87 2.6-.84.54-1.86.8-3.06.8-.83 0-1.58-.13-2.26-.4-.68-.27-1.25-.65-1.73-1.14-.48-.49-.85-1.08-1.1-1.77-.26-.69-.39-1.45-.39-2.28 0-.8.13-1.54.4-2.22.27-.68.65-1.27 1.13-1.75zm-.2 2.72h4.46c-.04-.64-.24-1.14-.6-1.5-.36-.35-.84-.53-1.43-.53-.38 0-.71.07-.99.2-.28.13-.51.3-.7.52-.19.22-.33.46-.42.74-.09.27-.14.55-.15.84l-.17-.27zM15.2 5h5.8v1.56H15.2V5z"/>
+              </svg>
+              Behance
+            </a>
+            <a href="mailto:arunprasathiyyappan03@gmail.com" class="social-link" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              Email Me
+            </a>
+          </div>
+        </div>
+        <div class="contact__right reveal reveal--delay-2">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Arunprasath" autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="arunprasathiyyappan03@gmail.com" autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="project">Project Type</label>
+              <select id="project">
+                <option value="">Select a project type</option>
+                <option>UX Research &amp; Strategy</option>
+                <option>UI Design</option>
+                <option>Front-End Development</option>
+                <option>Full Product Design</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell me about your project</label>
+              <textarea id="message" rows="4" placeholder="I'm working on a mobile app and need..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="logo-mark">AI</span>
+          <span>Arunprasath Iyyappan G M</span>
+        </div>
+        <p class="footer__copy">© 2026 · Designed &amp; Developed with ♥ by Arunprasath</p>
+        <p class="footer__role">UX/UI Designer &amp; Front-End Developer</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav__close" id="mobileClose">✕</button>
+    <ul>
+      <li><a href="#about" class="mnav-link">About</a></li>
+      <li><a href="#skills" class="mnav-link">Skills</a></li>
+      <li><a href="#casestudy" class="mnav-link">Case Study</a></li>
+      <li><a href="#projects" class="mnav-link">Projects</a></li>
+      <li><a href="#contact" class="mnav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
